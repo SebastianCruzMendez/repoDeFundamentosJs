@@ -8,3 +8,5 @@ let valor=(25000)
 console.log ("valor:",valor)
 
 console.log ("cliente:", cliente, "producto:", "valor:", valor)
+
+console.log ("buena tarde")
