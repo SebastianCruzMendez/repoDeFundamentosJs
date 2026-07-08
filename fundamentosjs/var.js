@@ -48,11 +48,11 @@ console.log (carroVacio,venta)
 
 //undefined
 let telefono
-console.log telefono
+console.log (telefono)
 
 // null
 let descuento = null
-console.log descuento
+console.log (descuento)
 
 // type off
 

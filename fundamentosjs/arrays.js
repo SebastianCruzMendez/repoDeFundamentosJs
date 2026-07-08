@@ -5,8 +5,8 @@ console.log(carrito);
 
 let carrito2 = [3, "Gaseosa", "Postre"];
 console.log(carrito2);
-console.log(carrito[0]);   
-console.log(carrito[5]);   
+console.log(carrito2[0]);   
+console.log(carrito2[5]);   
 
 let usuario = ["Pedrito", "Ana"];
 
